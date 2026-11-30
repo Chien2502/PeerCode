@@ -1,0 +1,7 @@
+﻿Phi�n ?� m?; ?ang ph�t t�n hi?u LAN
+READY 82ed36e095d224c8c85b57d306f68c5547b37461642c3d27ba99ea21774c88b3 192.168.1.9:64337
+DONE tick
+NETWORK ACTIVE
+FILE .gitattributes SYNCHRONIZED 0
+FILE shared/config.txt SYNCHRONIZED 0
+DONE status

@@ -1,0 +1,20 @@
+# Build outputs
+target/
+bin/
+
+# IDE workspace files
+.settings/
+.classpath
+.project
+
+# PeerCode runtime state (will be created in later phases)
+.peercode/
+
+# Local operating-system files
+Thumbs.db
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+

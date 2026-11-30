@@ -1,0 +1,14 @@
+vn.peercode.conflict.ConflictIntegrationTest: tests=2, failures=0, errors=0, skipped=0
+vn.peercode.domain.model.DomainModelTest: tests=4, failures=0, errors=0, skipped=0
+vn.peercode.git.GitRepositoryInspectorTest: tests=1, failures=0, errors=0, skipped=0
+vn.peercode.runtime.SessionArchiveTest: tests=2, failures=0, errors=0, skipped=0
+vn.peercode.runtime.ThreeProcessIntegrationTest: tests=1, failures=0, errors=0, skipped=0
+vn.peercode.session.AuthorityFaultTest: tests=2, failures=0, errors=0, skipped=0
+vn.peercode.session.SessionIntegrationTest: tests=2, failures=0, errors=0, skipped=0
+vn.peercode.storage.LocalStateStorageTest: tests=3, failures=0, errors=0, skipped=0
+vn.peercode.stress.Stage12StressSpec: tests=5, failures=0, errors=0, skipped=0
+vn.peercode.sync.WorkspaceIntegrationTest: tests=5, failures=0, errors=0, skipped=0
+vn.peercode.transfer.BlobTransferLoopbackTest: tests=3, failures=0, errors=0, skipped=0
+vn.peercode.transfer.WireCodecTest: tests=2, failures=0, errors=0, skipped=0
+vn.peercode.ui.DesktopSmokeTest: tests=1, failures=0, errors=0, skipped=0
+vn.peercode.workspace.BaselineManifestBuilderTest: tests=2, failures=0, errors=0, skipped=0

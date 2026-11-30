@@ -1,0 +1,5 @@
+network=loopback, one Windows host
+java=21.0.4+7-LTS
+os=Windows 11 amd64
+processors=16
+receivedBytes=349132800
